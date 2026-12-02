@@ -27,9 +27,9 @@ import javafx.stage.Stage;
         public void start(Stage stage) {
             bank.seedIfEmpty();
 
-            Label title = new Label("PULA BANK");
+            Label title = new Label("LEFIKA BANK");
             title.setStyle("-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: white;");
-            Label subtitle = new Label("Customer and Account Management");
+            Label subtitle = new Label("Rock-Solid Banking");
             subtitle.setStyle("-fx-text-fill: #bdc3c7;");
             VBox header = new VBox(2, title, subtitle);
             header.setPadding(new Insets(15));
